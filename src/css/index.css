@@ -1,0 +1,83 @@
+@charset "utf-8";
+@import './reset.css';
+
+body {
+    background-color:  rgb(23 24 32);
+    color: #fff;
+}
+.container {
+    width: min(100% - 30px, 1080px);
+    margin-inline: auto;
+}
+
+.flex {
+    display: flex;
+    /* gap: 40px; */
+}
+
+/*header */
+header  {
+    height: 60px;
+    background: #f90;
+    line-height: 60px;
+}
+
+header .flex {
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    text-transform: uppercase;
+    font-weight: 500;
+}
+/* section + section {
+    margin-top: 80px;
+} */
+
+ul.flex {
+    gap: 16px;
+}
+
+ul li{
+    list-style: none;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.secondary{
+    height: 36px;
+    width: 90px;
+    /* padding: 3px; */
+    background-color: #09f;
+    border-radius: 5px;
+    color: #fff;
+    line-height: 36px;
+    transition: all 0.3s ease-in-out;
+}
+
+.primary{
+    height: 36px;
+    width: 90px;
+    /* padding: 3px; */
+    background-color: #09f;
+    border-radius: 5px;
+    color: #fff;
+    line-height: 36px;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: rgb(7, 126, 206);
+
+}
+
+.red {
+    background-color: rgb(193, 40, 3);
+}
+section {
+    margin-top: 80px;
+}
